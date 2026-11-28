@@ -103,15 +103,21 @@ header {
     display: block;
     width: 100%;
     max-width: 380px;
-    max-height: 540px;
     height: auto;
-    margin: 4px auto 24px;
+    max-height: 540px;
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4px;
+    margin-bottom: 24px;
+
     object-fit: contain;
+    object-position: center;
+
     border: none;
     border-radius: 0;
     box-shadow: none;
 }
-
 /* CARTÃO DE CONSULTA */
 
 .consulta-card {
@@ -387,14 +393,18 @@ footer strong {
         font-size: clamp(42px, 10vw, 62px);
     }
 
-    .foto-mago {
-        width: 100%;
-        max-width: 350px;
-        max-height: 500px;
-        margin-top: 5px;
-        margin-bottom: 22px;
-    }
+   .foto-mago {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    max-height: 500px;
 
+    margin: 5px auto 22px;
+
+    object-fit: contain;
+    object-position: center;
+}
     .consulta-card {
         padding: 24px 18px;
     }
